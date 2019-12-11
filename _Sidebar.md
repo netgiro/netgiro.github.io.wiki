@@ -4,6 +4,6 @@
   * [Resources]
 * [Testing]
 * [API]
-  * [Checkout](https://github.com/netgiro/netgiro.github.io/wiki/Netgiro-API---Checkout)
+  * [Checkout](https://github.com/netgiro/netgiro.github.io/wiki/Netgiro-API-Checkout)
 * [Downloads]
   * [Web shop plugins]
