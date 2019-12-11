@@ -1,4 +1,4 @@
-* [Netgíró iFrame and HTTP POST]
+* [Introduction](https://github.com/netgiro/netgiro.github.io/wiki/Introduction)
   * [HTTP Post request]
   * [Additional functionality]
   * [Resources]
