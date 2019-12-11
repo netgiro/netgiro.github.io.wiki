@@ -1,6 +1,6 @@
 * [Introduction](https://github.com/netgiro/netgiro.github.io/wiki/Introduction)
   * [HTTP Post request]
-  * [Additional functionality]
+  * [Additional functionality](https://github.com/netgiro/netgiro.github.io/wiki/Additional-functionality)
   * [Resources]
 * [Testing]
 * [API]
